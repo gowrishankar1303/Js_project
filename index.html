@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habit Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div>
+        <p class="eyebrow">BUILD BETTER ROUTINES</p>
+        <h1>Habit Tracker</h1>
+        <p class="subtitle">Small steps every day make a big difference.</p>
+      </div>
+      <div class="date" id="todayDate"></div>
+    </header>
+
+    <section class="stats">
+      <article class="stat-card"><span>Total habits</span><strong id="totalHabits">0</strong></article>
+      <article class="stat-card"><span>Completed today</span><strong id="completedHabits">0</strong></article>
+      <article class="stat-card"><span>Today's progress</span><strong id="progressText">0%</strong></article>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div><h2>Today's habits</h2><p>Check off each habit when you finish it.</p></div>
+      </div>
+      <form id="habitForm" class="add-form">
+        <input id="habitInput" type="text" maxlength="50" placeholder="e.g. Read for 20 minutes" aria-label="New habit" required>
+        <button type="submit">+ Add habit</button>
+      </form>
+      <div id="habitList" class="habit-list"></div>
+      <p id="emptyMessage" class="empty">No habits yet. Add your first habit above!</p>
+    </section>
+
+    <section class="panel progress-panel">
+      <div class="section-heading"><div><h2>Daily progress</h2><p>Your completion rate for today.</p></div></div>
+      <div class="progress-track"><div id="progressBar" class="progress-fill"></div></div>
+      <p id="progressCaption" class="progress-caption">0 of 0 habits completed</p>
+    </section>
+
+    <footer>Stay consistent. Progress over perfection.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
